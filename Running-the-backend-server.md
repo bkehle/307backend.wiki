@@ -12,4 +12,4 @@ Changing the server port
 ---
 The server runs on port 8080 by default.
 
-Read this on how to change it: https://stackoverflow.com/questions/21083170/how-to-configure-port-for-a-spring-boot-application
+If you need to change it, read this: https://stackoverflow.com/questions/21083170/how-to-configure-port-for-a-spring-boot-application
