@@ -13,3 +13,7 @@ Changing the server port
 The server runs on port 8080 by default.
 
 If you need to change it, read this: https://stackoverflow.com/questions/21083170/how-to-configure-port-for-a-spring-boot-application
+
+Troubleshooting
+---
+If you're on Windows, don't run the server through WSL or else Android emulators won't be able to connect.
