@@ -7,10 +7,8 @@ if (condition) {
     // code goes here
 }
 ```
-
-Backend
----
-TODO
+* Try to keep line lengths below 100 characters.
+  * It's okay if you go a bit over, but try to keep the line readable.
 
 Frontend
 ---
